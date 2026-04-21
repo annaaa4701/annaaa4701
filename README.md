@@ -28,7 +28,7 @@ I’m interested in AI prompting, MCP automation, vibe coding, website building,
 - Interested in designing systems that support organization, tracking, and decision-making
 
 ## GitHub Stats
-![GitHub stats](https://github-readme-stats.vercel.app/api?username=your-github-id&show_icons=true)
+![GitHub stats](https://github-readme-stats.vercel.app/api?annaaa4701&show_icons=true)
 
 ## Contact
 - Email: annaaa4701@gmail.com 
