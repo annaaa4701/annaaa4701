@@ -32,4 +32,4 @@ I’m interested in AI prompting, MCP automation, vibe coding, website building,
 
 ## Contact
 - Email: annaaa4701@gmail.com 
-- LinkedIn: www.linkedin.com/in/nayeon-ahn-1208
+- LinkedIn: www.linkedin.com/in/nayeon-ahn-1208a52a5
